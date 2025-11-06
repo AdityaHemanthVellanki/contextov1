@@ -1,0 +1,13 @@
+{
+  "name": "contexto-mcp",
+  "version": "0.0.0",
+  "private": true,
+  "bin": {
+    "contexto-mcp": "bin/cli.js"
+  },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "build": "node -e \"console.log('build placeholder')\""
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "contexto-mcp-skeleton",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": ["backend", "mcp-cli"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start:backend": "pnpm --filter backend start",
+    "start:mcp-cli": "pnpm --filter mcp-cli start",
+    "build": "node -e \"console.log('build placeholder')\""
+  }
+}
